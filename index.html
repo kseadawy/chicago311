@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Chicago 311 Infrastructure Dashboard</title>
+
+  <!-- ArcGIS JS SDK 4.29 -->
+  <link rel="stylesheet"
+    href="https://js.arcgis.com/4.29/esri/themes/light/main.css"/>
+  <script src="https://js.arcgis.com/4.29/"></script>
+
+  <script type="module" crossorigin src="/assets/index-HJaVEelY.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-bzMfyJth.css">
+</head>
+<body>
+
+ <!-- KPI Bar -->
+<div id="kpi-bar">
+  <div class="kpi-card">
+    <div class="kpi-label">Total Violations</div>
+    <div class="kpi-value" id="kpi-total">—</div>
+  </div>
+  <div class="kpi-card critical">
+    <div class="kpi-label">Failed Inspections</div>
+    <div class="kpi-value" id="kpi-failed">—</div>
+  </div>
+  <div class="kpi-card open">
+    <div class="kpi-label">Open Violations</div>
+    <div class="kpi-value" id="kpi-open">—</div>
+  </div>
+  <div class="kpi-card closed">
+    <div class="kpi-label">Closed Inspections</div>
+    <div class="kpi-value" id="kpi-closed">—</div>
+  </div>
+</div>
+
+<!-- Filter Panel -->
+<div id="filter-panel">
+  <select id="filter-inspection">
+    <option value="">All Inspection Status</option>
+    <option value="FAILED">Failed</option>
+    <option value="CLOSED">Closed</option>
+    <option value="OPEN">Open</option>
+  </select>
+
+  <select id="filter-bureau">
+    <option value="">All Bureaus</option>
+    <option value="BOILER">Boiler</option>
+    <option value="CONSERVATION">Conservation</option>
+    <option value="ELECTRICAL">Electrical</option>
+    <option value="PLUMBING">Plumbing</option>
+  </select>
+
+  <select id="filter-category">
+    <option value="">All Categories</option>
+    <option value="COMPLAINT">Complaint</option>
+    <option value="PERIODIC">Periodic</option>
+  </select>
+
+  <button id="btn-reset">Reset</button>
+</div>
+
+  <!-- Map -->
+  <div id="viewDiv"></div>
+
+</body>
+</html>
